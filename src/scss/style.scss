@@ -6,7 +6,7 @@
 
 html {
   font-size: 16px;
-  line-height: 1.2;
+  line-height: 1.6;
 }
 
 body {
@@ -21,6 +21,15 @@ h1,
 h2,
 h3 {
   font-family: $font-heading;
+}
+h1{
+  font-size:3rem;
+}
+h2{
+  font-size:2.5rem;
+}
+h3{
+  font-size:1.8rem;
 }
 
 a {
@@ -81,6 +90,24 @@ a {
   }
 }
 
+//hamburgermeny
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+
+  span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: $color-accent;
+    border-radius: 3px;
+  }
+}
+
 //START PAGE
 #hero {
   min-height: 600px;
@@ -107,10 +134,6 @@ a {
       font-size: 4rem;
       margin: 1rem 0;
     }
-
-    p {
-      line-height: 1.7;
-    }
   }
 
   .btn-primary {
@@ -121,7 +144,7 @@ a {
     color: $color-primary;
     text-decoration: none;
     font-weight: 600;
-    transition: background 0.3s ease;
+    transition: background-color 0.3s ease;
     border-radius: 10px;
 
     &:hover {
@@ -130,8 +153,10 @@ a {
   }
 }
 
+//produktvisning
+
 #featured-goods {
-  padding: 5rem 10%;
+  padding: 3rem;
 
   .section-start {
     text-align: center;
@@ -144,7 +169,6 @@ a {
     }
 
     h2 {
-      font-size: 2.5rem;
       margin: 0.8rem 0;
     }
   }
@@ -175,10 +199,6 @@ a {
         color: $color-accent;
       }
 
-      p {
-        line-height: 1.6;
-      }
-
       a {
         display: inline-block;
         margin-top: 0.8rem;
@@ -193,6 +213,44 @@ a {
   }
 }
 
+//hitta till butiken
+#find-us {
+  background-color: $color-secondary;
+  padding: 3rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  color: $color-background;
+
+  .greeting {
+    letter-spacing: 0.3rem;
+    font-size: 0.8rem;
+  }
+
+  #find-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    #find-info {
+      flex: 1;
+    }
+  }
+
+  #find-info h3,
+  #find-us .greeting {
+    color: $color-accent;
+  }
+}
+
+
+
+
 //ABOUT PAGE
 #about-section {
   padding: 3rem;
@@ -202,11 +260,7 @@ a {
   margin: 0 auto;
 
   h1 {
-    font-size: 2.5rem;
-  }
-
-  p {
-    line-height: 1.7;
+    text-align:center;
   }
 }
 
@@ -217,7 +271,6 @@ a {
   h2 {
     text-align: center;
     color: $color-text;
-    font-size: 2.5rem;
   }
 
   #team-grid {
@@ -250,7 +303,6 @@ a {
         h3 {
           color: $color-accent;
           margin-top: 0;
-          font-size: 1.5rem;
         }
       }
     }
@@ -314,11 +366,11 @@ a {
       transition: background-color 0.3s ease, box-shadow 0.3s ease;
 
       &:hover {
-        background-color: darken($color-accent, 10%);
+        background-color: #867040;
       }
 
       &:active {
-        background-color:darken($color-accent, 20%);
+        background-color: #867040;
         box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
       }
     }
@@ -332,7 +384,6 @@ a {
   h1 {
     text-align: center;
     color: $color-text;
-    font-size: 2.5rem;
   }
 
   p {
@@ -397,24 +448,62 @@ a {
     font-size: 15px;
   }
 
-  #featured-goods {
-    .product-grid {
+  //hamburgermeny
+  #site-header {
+    position: relative;
+    flex-wrap: wrap;
+
+    .menu-toggle {
+      display: block;
+      z-index: 10;
+    }
+  }
+
+  #main-meny {
+    display: none;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    background-color: $color-primary;
+    top: 100%;
+
+    &.active {
+      display: block;
+    }
+
+    ul {
+      flex-direction: column;
+
+      li {
+        width: 100%;
+        text-align: center;
+
+        a {
+          font-size: 1.2rem;
+          border-bottom: 1px solid $color-accent;
+
+          &:hover {
+            background-color: $color-secondary;
+          }
+        }
+      }
+    }
+  }
+
+
+  #featured-goods,
+  #team-section {
+
+    .product-grid,
+    #team-grid {
       grid-template-columns: 1fr;
     }
   }
 
-  #team-section {
-    #team-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
+  @media (max-width:500px) {
+    html {
+      font-size: 14px;
     }
-  }
-}
 
-@media (max-width:500px) {
-  html {
-    font-size: 14px;
   }
-
 }
