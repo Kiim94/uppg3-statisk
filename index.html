@@ -1,13 +1,75 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/images/dice-favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>uppgift-3-statisk</title>
-  </head>
-  <body>
-    <div id="app"></div>
+    <title>D20 – Din butik för bordsrollspel</title>
+</head>
+
+<body>
+    <header id="site-header">
+        <a href="index.html" class="logo">
+            <img src="/images/dice-icon-redone.png" alt="">
+            <span>D20 (placeholder name)</span>
+        </a>
+
+        <nav id="main-meny">
+            <ul>
+                <li><a href="index.html" class="active">Start</a></li>
+                <li><a href="store.html">Butik</a></li>
+                <li><a href="news.html">Nyheter</a></li>
+                <li><a href="about.html">Om oss</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <p class="greeting">DITT ÖDE AVGÖRS MED ETT TÄRNINGSKAST</p>
+                <h1>SAMLAS. SPELA. ÄVENTYRA</h1>
+                <p>Upptäck tärningar, miniatyrer och tillbehör som gör ditt nästa rollspelsäventyr oförglömligt.</p>
+                <a href="store.html" class="btn-primary">Utforska vårt utbud i butiken</a>
+            </div>
+        </section>
+
+        <section id="featured-goods">
+            <div class="section-start">
+                <p class="greeting">VERKTYG FÖR DITT NÄSTA ÄVENTYR</p>
+                <h2>Upptäck dina favoriter</h2>
+                <p>Allt du behöver för dig och ditt party</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="/images/d20-unsplash.jpg" alt="Turkos d20 tärning">
+                    <div class="prod-info">
+                        <h3>Magiska tärningar</h3>
+                        <p>Gör varje tärningskast lite extra magiskt.</p>
+                        <a href="store.html">Hitta produkten</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="/images/dzmitry-dudov-dragon-figure.jpg" alt="Turkos d20 tärning">
+                    <div class="prod-info">
+                        <h3>Din karaktär</h3>
+                        <p>Låt din karaktär representeras rätt.</p>
+                        <a href="store.html">Hitta produkten</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="/images/osmany-m-leyva-aldana-dice-tower.jpg" alt="Turkos d20 tärning">
+                    <div class="prod-info">
+                        <h3>Låt tornet avgöra</h3>
+                        <p>Överlåt tärningens - och ditt - öde till ett tärningstorn.</p>
+                        <a href="store.html">Hitta produkten</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer id="footer"></footer>
     <script type="module" src="/src/main.js"></script>
-  </body>
+</body>
+
 </html>
