@@ -239,7 +239,6 @@ a {
   }
 
   #find-info h3,
-  #find-us .greeting,
   h2 {
     color: $color-accent;
   }
@@ -248,8 +247,6 @@ a {
 //ABOUT PAGE
 #about-section {
   max-width: 1200px;
-  justify-content: center;
-  align-items: center;
   margin: 0 auto;
 
   h1 {
@@ -457,6 +454,7 @@ a {
   justify-content: center;
   margin-bottom: 1rem;
   flex-wrap: wrap;
+
   button {
     border: none;
     color: $color-text;
@@ -496,7 +494,7 @@ a {
 
     strong {
       font-size: 1.3rem;
-      margin-top:auto;
+      margin-top: auto;
       margin-bottom: 1rem;
     }
 
@@ -566,31 +564,22 @@ a {
     }
   }
 
-  #news-grid {
-    .news-card {
-      flex-direction: column;
+  #news-grid .news-card {
+    flex-direction: column;
 
-
-      img {
-        width: 100%;
-        height: 240px;
-      }
+    img {
+      width: 100%;
+      height: 240px;
     }
   }
 
-
-
-  #featured-goods,
-  #team-section,
-  #store-section {
-
-    .product-grid,
-    #team-grid,
-    .store-grid {
-      grid-template-columns: 1fr;
-    }
+  #featured-goods .product-grid,
+  #team-section #team-grid,
+  #store-section .store-grid {
+    grid-template-columns: 1fr;
   }
 }
+
 
 @media (max-width:500px) {
   html {
