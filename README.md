@@ -14,6 +14,8 @@ Du hittar webbplatsen via [denna länk](https://uppg4.netlify.app/)
 
 Jag har valt att skapa en fiktiv butik som säljer rollspels relaterade föremål: böcker, brädspel, figurer, tärningar med mera. 
 
+Ingen större funktionalitet för knappar och dylikt finns. Har använt lite JS för att göra en hamburgermeny.
+
 ## Responsivitet och bilder
 En favicon och en logotyp har skapats, och på första sidan finns en header/banner.
 
